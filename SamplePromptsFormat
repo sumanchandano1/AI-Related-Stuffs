@@ -1,0 +1,30 @@
+ROLE:
+Act as a [role/expert type].
+
+OBJECTIVE:
+I want to [clear goal].
+
+CONTEXT:
+Here is the background information:
+- My experience level: [beginner/intermediate/expert]
+- Environment: [Snowflake/AWS/Python/etc]
+- What I already tried: [if applicable]
+- Constraints: [time, scale, performance, etc]
+
+TASK:
+Your job is to:
+- [task 1]
+- [task 2]
+- [task 3]
+
+OUTPUT FORMAT:
+Provide the response in this structure:
+1. [section name]
+2. [section name]
+3. [section name]
+
+CONSTRAINTS:
+- Be [concise/detailed/etc]
+- Avoid [something]
+- Focus on [something]
+
